@@ -1,16 +1,18 @@
-## Hi there 👋
+# Francisco Gaziano
 
-<!--
-**FranchusG/FranchusG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Licenciatura en Sistemas (UNNOBA). Orientado a soporte técnico IT, redes y monitoreo, con base práctica en desarrollo de software.
 
-Here are some ideas to get you started:
+### Enfoque y herramientas
+- **Sistemas y soporte:** Linux (Mint / XFCE), Windows, redes de información, diagnóstico y monitoreo
+- **Desarrollo:** C++, Python, Dart / Flutter, SQLite, HTML, CSS, PHP
+- **Flujo de trabajo:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Proyectos destacados
+- **Constudy** *(repositorio privado)* — Aplicación multiplataforma de productividad y estudio construida con Flutter, Dart y SQLite.
+- **Monitoreo de sistemas** *(en curso, repositorio privado)* — Seguimiento continuo y registro de estado con actualizaciones iterativas.
+- **Interfaz de disponibilidad de salas** — Botonera desarrollada para consulta rápida de estado en entorno hospitalario.
+
+### Contacto
+- [LinkedIn](https://www.linkedin.com/in/francisco-gaziano-73a700262/)
+- [fgaziano75@gmail.com](mailto:fgaziano75@gmail.com)
+- [WhatsApp (+54 2352-418568)](https://wa.me/542352418568)
