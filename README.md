@@ -9,8 +9,7 @@ Estudiante de Licenciatura en Sistemas (UNNOBA). Orientado a soporte técnico IT
 
 ### Proyectos destacados
 - **Constudy** *(repositorio privado)* — Aplicación multiplataforma de productividad y estudio construida con Flutter, Dart y SQLite.
-- **Monitoreo de sistemas** *(en curso, repositorio privado)* — Seguimiento continuo y registro de estado con actualizaciones iterativas.
-- **Interfaz de disponibilidad de salas** — Botonera desarrollada para consulta rápida de estado en entorno hospitalario.
+
 
 ### Contacto
 - [LinkedIn](https://www.linkedin.com/in/francisco-gaziano-73a700262/)
