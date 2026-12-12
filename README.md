@@ -3,8 +3,8 @@
 Estudiante de Licenciatura en Sistemas (UNNOBA). Orientado a soporte técnico IT, redes y monitoreo, con base práctica en desarrollo de software.
 
 ### Enfoque y herramientas
-- **Sistemas y soporte:** Linux (Mint / XFCE), Windows, redes de información, diagnóstico y monitoreo
-- **Desarrollo:** C++, Python, Dart / Flutter, SQLite, HTML, CSS, PHP
+- **Sistemas y soporte:** Linux, Windows, redes de información, diagnóstico y monitoreo
+- **Desarrollo:** C++, Dart / Flutter, SQLite, HTML, CSS, PHP
 - **Flujo de trabajo:** Git, GitHub, VS Code
 
 ### Proyectos destacados
