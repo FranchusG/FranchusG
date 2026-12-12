@@ -14,4 +14,3 @@ Estudiante de Licenciatura en Sistemas (UNNOBA). Orientado a soporte técnico IT
 ### Contacto
 - [LinkedIn](https://www.linkedin.com/in/francisco-gaziano-73a700262/)
 - [fgaziano75@gmail.com](mailto:fgaziano75@gmail.com)
-- [WhatsApp (+54 2352-418568)](https://wa.me/542352418568)
